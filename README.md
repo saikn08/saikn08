@@ -1,8 +1,6 @@
 ## Hi 👋
 ## I'm Sai Krishna N 
 
-### Tech Stack
-
 [![My Skills](https://skillicons.dev/icons?i=py,c,cpp,html,css,git,arduino,mysql,vscode,verilog&perline=5)](https://skillicons.dev)
 
 <!--
