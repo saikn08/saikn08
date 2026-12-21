@@ -1,5 +1,5 @@
 ## Hi there 👋
-## I'm Sai Krishna N 👋
+## I'm Sai Krishna N 
 
 ### Tech Stack
 
