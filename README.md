@@ -3,7 +3,7 @@
 
 ### Tech Stack
 
-[![My Skills](https://skillicons.dev)](https://skillicons.dev)
+[![My Skills]([https://skillicons.dev](https://skillicons.dev/icons?i=py,c,cpp,html,css,git,arduino,mysql,verilog,vscode&perline=5))](https://skillicons.dev)
 
 <!--
 ### Currently Exploring
