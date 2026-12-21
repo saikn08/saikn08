@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi 👋
 ## I'm Sai Krishna N 
 
 ### Tech Stack
